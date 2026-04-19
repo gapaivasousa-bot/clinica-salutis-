@@ -1,0 +1,154 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* SCROLL SUAVE */
+html {
+  scroll-behavior: smooth;
+}
+
+/* NAV */
+nav {
+  background: #b8c976;
+  color: rgb(235, 230, 221);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 17px;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.material-symbols-outlined {
+  font-size: 30px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: rgb(233, 216, 216);
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #bcdabd;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(rgba(128, 128, 30, 0.5), rgba(109, 151, 126, 0.5)),
+              url("img/banner.jpg") center/cover;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+header h1 {
+  font-size: 40px;
+}
+
+/* SEÇÕES */
+h2 {
+  text-align: center;
+  margin: 40px 0 20px;
+}
+
+h3 {
+    text-align: center;
+  margin: 40px 0 20px;
+}
+
+.Especialidades {
+    text-align: center;
+  background: #e8f5e9;
+  padding-bottom: 30px;
+}
+/* CARDS */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.card {
+  background: #eae2e2;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+  padding: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* FORMULÁRIO */
+.formulario {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 300px;
+  margin: auto;
+}
+
+input, button {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #a6cca8;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1b5e20;
+}
+
+/* FOOTER */
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+
+}
+
+.especialidades {
+  background-color: #a9d1ac !important;
+  color: white !important;
+  text-align: center;
+  padding: 60px 20px;
+}
